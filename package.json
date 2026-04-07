@@ -1,0 +1,31 @@
+{
+  "name": "npm-package-template",
+  "version": "0.0.1",
+  "description": "A simple npm package template that uses typescript",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "repository": {
+    "url": "git+https://github.com/yourusername/repositoryname.git",
+    "type": "git",
+    "clean:win": "rmdir /s dist",
+    "clean:linux": "rm -rf dist",
+    "clean:macos": "rm -rf dist"
+  },
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "build": "tsup src/index.ts --format esm,cjs --dts"
+  },
+  "keywords": [
+    "RandomKeyword",
+    "RandomKeywordAgain"
+  ],
+  "author": "Your username",
+  "license": "LICENSE",
+  "packageManager": "pnpm@10.33.0",
+  "dependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.2"
+  }
+}
